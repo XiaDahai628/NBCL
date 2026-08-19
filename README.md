@@ -1,1 +1,1 @@
-This is the code for the paper “A novel clustering method for best vector generation in success history-based differential evolution”, whose URL is https://link.springer.com/article/10.1007/s10586-026-06151-4
+the code for the paper “A novel clustering method for best vector generation in success history-based differential evolution”, whose URL is https://link.springer.com/article/10.1007/s10586-026-06151-4
